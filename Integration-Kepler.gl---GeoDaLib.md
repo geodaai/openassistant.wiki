@@ -1,3 +1,20 @@
+- What GeoDa.AI Would Bring
+
+  - From Geoviz to Spatial Analytics
+  - Exploratory (spatial) data analysis (EDA & ESDA) toolbox for area data ([full functionality](https://geodacenter.github.io/cheatsheet.html))
+  - Two books by Luc Anselin explaining the methods ([vol 1](https://lanselin.github.io/introbook_vol1/) and [vol 2](https://lanselin.github.io/introbook_vol2/))
+
+- From Geoviz to AI-Assisted Reasoning
+  - Replace traditional menus to access spatial analytics with Q&As of AI Assistant
+  - Can AI Assistant guide users through reasoning with spatial data?
+
+- Main use cases / educational goals (learning to reason with spatial data): 
+
+  - Learning to think spatially with data (spatial reasoning)
+  - Learning spatial statistical methods (statistical reasoning)
+  - Applying scientific reasoning to exploratory spatial data analysis to gain insights about health, housing, crime, …
+
+
 ## Stage 1
 
 - Data classification to identify spatial outliers
